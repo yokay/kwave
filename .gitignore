@@ -36,4 +36,6 @@ tests/reference_outputs
 # Data and output files
 kspaceFirstOrder-*_metadata.json
 
+cufft64_10.dll
+
 
