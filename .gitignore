@@ -21,7 +21,10 @@ build/
 src/
 transfer_temp/
 docs/_build/
+<<<<<<< HEAD
 kwave/bin/
+=======
+>>>>>>> 89494d978ee86e5a9a0b2f3bc293ebb9ae6a0a71
 
 # Package manager files
 Pipfile.lock
@@ -35,6 +38,7 @@ test_local.sh
 tests/reference_outputs
 
 # Data and output files
+<<<<<<< HEAD
 *.mat
 *.mp4
 *.h5
@@ -44,4 +48,10 @@ tests/reference_outputs
 *.asv
 kspaceFirstOrder-*_metadata.json
 
+=======
+kspaceFirstOrder-*_metadata.json
+
+cufft64_10.dll
+
+>>>>>>> 89494d978ee86e5a9a0b2f3bc293ebb9ae6a0a71
 
