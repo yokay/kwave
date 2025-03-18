@@ -52,6 +52,7 @@ kspaceFirstOrder-*_metadata.json
 kspaceFirstOrder-*_metadata.json
 
 cufft64_10.dll
+kspaceFirstOrder-CUDA
 
 >>>>>>> 89494d978ee86e5a9a0b2f3bc293ebb9ae6a0a71
 
