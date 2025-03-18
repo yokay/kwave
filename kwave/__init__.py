@@ -139,7 +139,6 @@ def binaries_present() -> bool:
             "binaries will be downloaded automatically.",
         )
 
-    return True
     return len(missing_binaries) == 0
 
 
