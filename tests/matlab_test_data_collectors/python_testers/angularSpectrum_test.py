@@ -1,8 +1,10 @@
 import os
 from pathlib import Path
-
+import sys
 import numpy as np
-
+# 添加项目根目录到 Python 路径
+sys.path.append(str(Path(__file__).resolve().parents[4]))
+print(sys.path)
 from kwave.utils.angular_spectrum import angular_spectrum
 from tests.matlab_test_data_collectors.python_testers.utils.record_reader import TestRecordReader
 
